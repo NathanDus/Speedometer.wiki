@@ -1,2 +1,2 @@
 Welcome to the Speedometer wiki!
-![](https://drive.google.com/drive/folders/0BywnHL47ov0QM2RUODFNamxiOU0)
+![](https://drive.google.com/open?id=0BywnHL47ov0QcUt2S2tweXJ6c00)
